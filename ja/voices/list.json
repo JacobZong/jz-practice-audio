@@ -1,0 +1,50 @@
+[
+ {
+  "file": "Nanami-HD.mp3",
+  "voice": "ja-JP-Nanami:DragonHDLatestNeural",
+  "gender": "F",
+  "hd": true
+ },
+ {
+  "file": "Aoi.mp3",
+  "voice": "ja-JP-AoiNeural",
+  "gender": "F",
+  "hd": false
+ },
+ {
+  "file": "Mayu.mp3",
+  "voice": "ja-JP-MayuNeural",
+  "gender": "F",
+  "hd": false
+ },
+ {
+  "file": "Shiori.mp3",
+  "voice": "ja-JP-ShioriNeural",
+  "gender": "F",
+  "hd": false
+ },
+ {
+  "file": "Masaru-HD.mp3",
+  "voice": "ja-JP-Masaru:DragonHDLatestNeural",
+  "gender": "M",
+  "hd": true
+ },
+ {
+  "file": "Naoki.mp3",
+  "voice": "ja-JP-NaokiNeural",
+  "gender": "M",
+  "hd": false
+ },
+ {
+  "file": "Daichi.mp3",
+  "voice": "ja-JP-DaichiNeural",
+  "gender": "M",
+  "hd": false
+ },
+ {
+  "file": "MasaruMultilingual.mp3",
+  "voice": "ja-JP-MasaruMultilingualNeural",
+  "gender": "M",
+  "hd": false
+ }
+]
